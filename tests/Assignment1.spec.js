@@ -16,5 +16,6 @@ await expect(page.getByLabel("password")).toBeVisible();
 const currentUrl=page.url();
 expect(currentUrl).toContain("/login");
 await expect(page.getByRole("button", { name: "Sign In" })).toBeVisible();
+await expect(page.locator('h1:has-text("Sign in to EventHub")')).toBeVisible();
 
 })
